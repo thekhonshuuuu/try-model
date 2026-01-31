@@ -1,0 +1,49 @@
+# ========================================
+# NEPSE Stock Intelligence Platform
+# Requirements File
+# ========================================
+
+# Core Framework
+streamlit==1.31.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.3
+python-dateutil==2.8.2
+
+# Machine Learning (Required)
+scikit-learn==1.4.0
+
+# Visualization
+plotly==5.18.0
+matplotlib==3.8.2
+
+# ========================================
+# OPTIONAL DEPENDENCIES
+# Install based on desired features
+# ========================================
+
+# Deep Learning (Optional - for LSTM models)
+# Uncomment to enable:
+# tensorflow==2.15.0
+
+# Sentiment Analysis (Optional - for Reddit analysis)
+# Uncomment to enable:
+# transformers==4.36.0
+# torch==2.1.0
+
+# ========================================
+# INSTALLATION INSTRUCTIONS
+# ========================================
+
+# Basic installation (without optional features):
+# pip install -r requirements.txt
+
+# With TensorFlow (for LSTM):
+# pip install tensorflow==2.15.0
+
+# With sentiment analysis:
+# pip install transformers torch
+
+# Full installation (all features):
+# pip install tensorflow transformers torch

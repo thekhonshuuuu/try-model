@@ -1,0 +1,47 @@
+# Core Dependencies
+streamlit>=1.30.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.18.0
+scikit-learn>=1.3.0
+
+# Date/Time
+python-dateutil>=2.8.0
+
+# HTTP Requests (for Reddit)
+requests>=2.31.0
+
+# ========================================
+# OPTIONAL DEPENDENCIES
+# Install based on needed features
+# ========================================
+
+# Deep Learning (for LSTM)
+# Uncomment to enable:
+# tensorflow>=2.15.0
+# tensorflow-cpu>=2.15.0  # For CPU-only systems
+
+# XGBoost (for Gradient Boosting)
+# Uncomment to enable:
+# xgboost>=2.0.0
+
+# Sentiment Analysis (for BERT)
+# Uncomment to enable:
+# transformers>=4.35.0
+# torch>=2.1.0
+# sentencepiece>=0.1.99
+
+# ========================================
+# INSTALLATION INSTRUCTIONS
+# ========================================
+
+# Basic installation (works without optional features):
+# pip install -r requirements.txt
+
+# Full installation (all features):
+# pip install streamlit pandas numpy plotly scikit-learn python-dateutil requests
+# pip install tensorflow transformers torch xgboost
+
+# For CPU-only systems:
+# pip install tensorflow-cpu
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
